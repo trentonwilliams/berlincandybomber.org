@@ -109,3 +109,6 @@ main.page{background:transparent}body:has(main.page){background:#fffdf8}.head{ba
 .drops .shot{margin:6px 0 10px}.drops .shot img{display:block;width:auto;max-width:100%;max-height:280px;border:8px solid #fff;box-shadow:0 2px 14px #5b4a2a33}
 @media(max-width:899px){.beat{grid-template-columns:1fr;gap:14px;margin-bottom:2em}.beat img{max-height:440px}}
 .gal+.beat,.gal+.prose,.more+.beat{margin-top:2em}
+
+.special{margin:0 0 1.6em}.res.stage{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.res.stage li{margin:0 0 .7em}@media(max-width:760px){.res.stage{grid-template-columns:1fr}}
+.res.stage .vid img{width:100%;max-width:none;height:100%}
