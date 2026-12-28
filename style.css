@@ -44,3 +44,21 @@ footer{background:var(--deep);color:#fff;padding-block:38px}footer a{color:#fff}
 
 details{border:1px solid #c9d6e2;border-radius:4px;margin:1em 0;max-width:46rem}summary{cursor:pointer;padding:.8em 1em;font-weight:600;color:#123c66}details .prose{padding:0 1em .6em}
 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.4em 2.6em;margin:0 0 1.6em}.quotes blockquote{margin:0;padding-left:1.1em;border-left:4px solid var(--red,#c8202f);font:600 clamp(20px,2vw,25px)/1.4 "Zilla Slab",serif;color:#123c66}
+
+.motto{background:#f6c445;color:#16202b;text-align:center;padding:16px max(5vw,18px)}.motto p{margin:0;font:600 clamp(20px,2.3vw,31px)/1.3 "Zilla Slab",Georgia,serif;text-wrap:balance}.motto span{font-size:16px}
+.hero.kids img{object-position:35% 40%}.cream{background:#fbf4e4}.home{position:relative}
+.story{background:none;padding-block:clamp(40px,6vw,90px)}.home{background:#fffdf8}
+.scene{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,4vw,64px);align-items:center;margin:0 0 clamp(44px,7vw,104px)}.scene:nth-of-type(even) .pic{order:2}
+.scene img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;border:10px solid #fff;box-shadow:0 2px 14px #5b4a2a33}.scene h3{font-size:clamp(25px,2.6vw,35px);margin:0 0 .4em}.scene p{font-size:19px}
+.scene blockquote{margin:0;font:600 clamp(21px,2.1vw,28px)/1.35 "Zilla Slab",Georgia,serif;color:#a81824;text-wrap:pretty}.src{max-width:43rem}
+.letters{background:#fbf4e4}.letter{background:#fff;padding:clamp(16px,2.4vw,34px);border:2px dashed #d8b8a0}.letter h3{margin:0 0 .5em}.letter img{width:100%}.lead{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:22px}
+.lead .big{font:600 clamp(22px,2.5vw,33px)/1.35 "Zilla Slab",Georgia,serif}.de{color:var(--soft);font-style:italic}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-bottom:28px}.pair img{aspect-ratio:10/7;object-fit:cover;object-position:top;margin-bottom:16px}
+.gum{background:#f6c445}.gum p{font-size:20px;max-width:43rem}
+.drift{position:fixed;right:1.6vw;top:90px;width:54px;pointer-events:none;z-index:5;display:none}
+@media(min-width:1401px) and (prefers-reduced-motion:no-preference){.drift{display:block}}
+@media(max-width:760px){.scene,.lead{grid-template-columns:1fr}.scene:nth-of-type(even) .pic{order:0}.hero.kids img{max-height:none}}
+@media print{.drift{display:none}}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:26px;margin-bottom:28px}.shelf a{color:inherit;text-decoration:none}.shelf img,.shelf .cover{height:290px;width:auto;max-width:100%;object-fit:contain;object-position:left bottom}.shelf .cover{width:200px}.shelf a>b{display:block;font:600 19px/1.25 "Zilla Slab",serif;margin-top:12px}.shelf a:hover>b{color:var(--red)}.shelf small{color:var(--soft);font-size:15px}
+.cover{background:var(--sky);color:#fff;border-top:12px solid #f6c445;padding:22px 16px;aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:space-between}.cover b{font:600 25px/1.15 "Zilla Slab",serif}.cover span{font-size:15px;line-height:1.35}.res .cover{max-width:190px}
+.grp{font-size:clamp(28px,3.2vw,38px);margin:1.6em 0 .6em}.grp:first-child{margin-top:0}
