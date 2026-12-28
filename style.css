@@ -188,3 +188,12 @@ header.top .line{background:var(--gold) var(--grain);color:#16202b;text-align:ce
 body:has(.motto) header.top .line{display:none}body:has(.motto) header.top.past .line{display:block}
 .way .panel{top:66px}html{scroll-padding-top:158px}.drops li{scroll-margin-top:150px}
 @media(max-width:760px){header.top .line{font-size:15px;padding:4px 10px 5px}.line span{display:none}}@media print{.line{display:none}}
+
+/* fixes from the Dec 28 audit */
+nav.decades,nav.years{display:flex;position:static;padding:0;max-height:none;overflow:visible;background:none}nav.years{border:0}
+.lb figcaption{color:#fff;font-size:18px}figcaption,.drops small,.vid small{font-size:16px}.drops small a{display:inline-block;padding:6px 0}
+.hero :focus-visible,.head :focus-visible,.here .wrap>:focus-visible,.blue :focus-visible,footer :focus-visible{outline-color:#fff}
+@media(max-width:1100px){.maps{grid-template-columns:minmax(0,1fr)}.map.utah{max-width:430px}}
+@media(max-width:760px){html{scroll-padding-top:178px}.here .t:has(~button){display:none}.here button{flex:1 1 auto;border-left:0;padding:8px 26px 8px 0;text-align:left;position:relative}.here button::after{position:absolute;right:4px}}
+@media(max-width:374px){.brand{font-size:15px;white-space:normal;flex:0 1 auto;min-width:0;gap:7px}#menu{padding:10px 12px}header.top .wrap{gap:8px;padding-inline:12px}}
+@media print{.dates{background:none;color:#16202b;padding:0}.jump,.chapters,.decades,.years,.next{display:none!important}}
