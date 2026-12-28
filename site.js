@@ -37,5 +37,16 @@ b.addEventListener('click',()=>{if(w.classList.contains('show')&&Date.now()-at<5
 document.addEventListener('click',e=>{if(!w.contains(e.target)||e.target.closest('.panel a'))set(false)});w.addEventListener('focusout',e=>{if(e.relatedTarget&&!w.contains(e.relatedTarget))set(false)});
 addEventListener('keydown',e=>{if(e.key=='Escape'&&w.classList.contains('show')){set(false);b.focus()}})}}
 
+// small round pictures under the title: each opens its own short list on hover, click or keyboard
+{const L=[...document.querySelectorAll('.starts>ul>li')],set=(l,o)=>{clearTimeout(l.t);if(o){L.forEach(x=>x!==l&&set(x,false));if(!l.classList.contains('open'))l.at=Date.now()}l.classList.toggle('open',o);l.firstChild.setAttribute('aria-expanded',o)};
+L.forEach(l=>{const b=l.firstChild;l.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')set(l,true)});l.addEventListener('pointerleave',e=>{if(e.pointerType=='mouse')l.t=setTimeout(()=>set(l,false),250)});
+b.addEventListener('click',()=>{if(l.classList.contains('open')&&Date.now()-l.at<500)return;set(l,!l.classList.contains('open'))});
+l.addEventListener('focusout',e=>{if(e.relatedTarget&&!l.contains(e.relatedTarget))set(l,false)});l.querySelector('.drop').addEventListener('click',e=>{if(e.target.closest('a'))set(l,false)});
+l.addEventListener('keydown',e=>{if(e.key=='Escape'&&l.classList.contains('open')){set(l,false);b.focus()}})});
+document.addEventListener('click',e=>{if(!e.target.closest('.starts'))L.forEach(l=>set(l,false))});
+// the row tucks away while scrolling; the margin keeps the page from jumping when it does
+const h=document.querySelector('header.top');if(h&&L.length){const f=()=>{const o=scrollY>170;if(o==h.classList.contains('slim'))return;const a=h.offsetHeight;h.classList.toggle('slim',o);if(o){L.forEach(l=>set(l,false));h.style.marginBottom=a-h.offsetHeight+'px'}else h.style.marginBottom=''};
+addEventListener('scroll',f,{passive:true});addEventListener('resize',()=>{h.classList.remove('slim');h.style.marginBottom='';f()},{passive:true});f()}}
+
 // home page: once the large motto has scrolled away, the thin line under the menu takes over
-{const m=document.querySelector('.motto'),h=document.querySelector('header.top');if(m&&h){const f=()=>h.classList.toggle('past',m.getBoundingClientRect().bottom<66);for(const e of['scroll','resize'])addEventListener(e,f,{passive:true});f()}}
+{const m=document.querySelector('.motto'),h=document.querySelector('header.top');if(m&&h){const f=()=>h.classList.toggle('past',m.getBoundingClientRect().bottom<h.querySelector('.wrap').offsetHeight);for(const e of['scroll','resize'])addEventListener(e,f,{passive:true});f()}}
