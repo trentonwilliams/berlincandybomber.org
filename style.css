@@ -1,4 +1,4 @@
-:root{--weave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .8' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .75  0 0 0 0 .88  0 0 0 0 1  .4 0 0 0 -.15'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .02  0 0 0 0 .1  0 0 0 0 .22  0 .6 0 0 -.22'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3Crect width='300' height='300' filter='url(%23b)'/%3E%3C/svg%3E");--gold:#dcb866;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .8' numOctaves='3' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .84  .9 0 0 0 -.3'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .27  0 0 0 0 .06  0 .8 0 0 -.3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3Crect width='300' height='300' filter='url(%23b)'/%3E%3C/svg%3E");--sky:#1d5c96;--deep:#123c66;--ink:#16202b;--paper:#fff;--mist:#e9f1f8;--line:#c9d6e2;--red:#c8202f;--soft:#4a5866}
+:root{--laid:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6 .8' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .4  0 0 0 0 .16  .55 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3C/svg%3E");--weave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .8' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .75  0 0 0 0 .88  0 0 0 0 1  .4 0 0 0 -.15'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .02  0 0 0 0 .1  0 0 0 0 .22  0 .6 0 0 -.22'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3Crect width='300' height='300' filter='url(%23b)'/%3E%3C/svg%3E");--gold:#dcb866;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .8' numOctaves='3' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .84  .9 0 0 0 -.3'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .5' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .27  0 0 0 0 .06  0 .8 0 0 -.3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3Crect width='300' height='300' filter='url(%23b)'/%3E%3C/svg%3E");--sky:#1d5c96;--deep:#123c66;--ink:#16202b;--paper:#fff;--mist:#e9f1f8;--line:#c9d6e2;--red:#c8202f;--soft:#4a5866}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.1;font-weight:600;text-wrap:balance;margin:0 0 .6em}
@@ -54,8 +54,8 @@ details{border:1px solid #c9d6e2;border-radius:4px;margin:1em 0;max-width:46rem}
 .letters{background:#fbf4e4}.letter{background:#fff;padding:clamp(16px,2.4vw,34px);border:2px dashed #d8b8a0}.letter h3{margin:0 0 .5em}.letter img{width:100%}.lead{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:22px}
 .lead .big{font:600 clamp(22px,2.5vw,33px)/1.35 "Zilla Slab",Georgia,serif}.de{color:var(--soft);font-style:italic}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-bottom:28px}.pair img{aspect-ratio:10/7;object-fit:cover;object-position:top;margin-bottom:16px}
 .gum{background:var(--gold) var(--grain)}.gum p{font-size:20px;max-width:43rem}
-.drift{position:fixed;right:1.6vw;top:90px;width:54px;pointer-events:none;z-index:5;display:none}
-@media(min-width:1401px) and (prefers-reduced-motion:no-preference){.drift{display:block}}
+.drift{position:fixed;right:.9vw;top:90px;width:clamp(28px,3.2vw,54px);pointer-events:none;z-index:5;display:none;opacity:0;transition:opacity .4s}.drift.on{opacity:1}
+@media(min-width:900px) and (prefers-reduced-motion:no-preference){.drift{display:block}}
 @media(max-width:760px){.scene,.lead{grid-template-columns:1fr}.scene:nth-of-type(even) .pic{order:0}.hero.kids img{max-height:none}}
 @media print{.drift{display:none}}
 
@@ -89,5 +89,23 @@ main.page{background:transparent}body:has(main.page){background:#fffdf8}.head{ba
 .hero.kids{background:#123c66;isolation:isolate}.hero.kids::before,.hero.kids::after{content:"";position:absolute;z-index:0;pointer-events:none}
 .hero.kids::before{inset:0;background:url(sky.jpg) 0 0/100% 100%}
 .hero.kids::after{inset:0;background:var(--weave),linear-gradient(160deg,#12508ad0,#0d3358e6)}
-.hero.kids .fall.blue{background:none;z-index:1}
 @media print{.hero.kids::before,.hero.kids::after{display:none}}
+/* the same textures on every page: sky blue behind page titles, a gold line under them, faint paper grain on the cream panels */
+.head{position:relative;isolation:isolate;border:0;padding-bottom:8px;background:var(--weave),linear-gradient(160deg,#12508ad0,#0d3358e6),url(sky.jpg) 0 0/100% 100% #123c66}
+.head::after{content:"";position:absolute;inset:auto 0 0;height:8px;background:var(--gold) var(--grain)}
+.head .wrap,.head h1,.head a{color:#fff}.head img{background:none}
+.cream,.letters,.aside{background:#fbf4e4 var(--laid)}.mist{background:var(--mist) var(--laid)}
+@media print{.head{background:none}.head .wrap,.head h1,.head a{color:#16202b}}
+/* small parachutes in the left corner of the gold banner; they come out from under the menu and start again at the bottom of the banner */
+.motto{position:relative;overflow:hidden}.motto p,.motto span{position:relative;z-index:1}
+.fall.gold i{translate:none;top:22%}.fall.gold i+i{display:none}
+@media(prefers-reduced-motion:no-preference){.fall.gold i{animation-name:dropin}.fall.gold i+i{display:block}}
+@keyframes dropin{from{top:-64px}to{top:104%}}
+@media(max-width:899px){.fall.gold{display:none}}
+/* story pages: a picture beside the words it belongs to */
+.beat{display:grid;grid-template-columns:minmax(0,43rem) minmax(0,1fr);gap:clamp(24px,3.4vw,52px);align-items:start;margin-bottom:1.6em}
+.beat .pics{display:grid;gap:18px;padding-top:.4em}.beat figure{margin:0}.beat img{display:block;max-width:100%;width:auto;height:auto;max-height:330px;border:8px solid #fff;box-shadow:0 2px 14px #5b4a2a33}
+.beat .prose>:last-child{margin-bottom:0}
+.drops .shot{margin:6px 0 10px}.drops .shot img{display:block;width:auto;max-width:100%;max-height:280px;border:8px solid #fff;box-shadow:0 2px 14px #5b4a2a33}
+@media(max-width:899px){.beat{grid-template-columns:1fr;gap:14px;margin-bottom:2em}.beat img{max-height:440px}}
+.gal+.beat,.gal+.prose,.more+.beat{margin-top:2em}
