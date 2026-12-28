@@ -112,3 +112,5 @@ main.page{background:transparent}body:has(main.page){background:#fffdf8}.head{ba
 
 .special{margin:0 0 1.6em}.res.stage{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.res.stage li{margin:0 0 .7em}@media(max-width:760px){.res.stage{grid-template-columns:1fr}}
 .res.stage .vid img{width:100%;max-width:none;height:100%}
+.vid small b{color:var(--ink,#1d2a3a);font-weight:600}.chap{margin:-6px 0 18px;color:var(--soft)}
+.vids[hidden]{display:none}
