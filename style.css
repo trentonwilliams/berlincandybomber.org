@@ -73,3 +73,14 @@ main.page{background:transparent}body:has(main.page){background:#fffdf8}.head{ba
 .docs small a{display:inline-block;padding:4px 2px}
 @media(max-width:1180px){nav.jump{display:flex}}
 @media(max-width:760px){.tiles,.shelf{grid-template-columns:1fr 1fr;gap:18px 14px}.shelf img{height:210px}.vids{grid-template-columns:1fr 1fr;gap:18px 12px}.vid h3{font-size:15px}.docs li{padding:14px 0}.tiles b,.shelf a>b{font-size:17px}}
+.drops{list-style:none;padding:0;margin:0 0 1.5em;max-width:60rem}.drops li{display:grid;grid-template-columns:10.5rem 1fr;gap:6px 26px;padding:16px 0;border-bottom:1px solid var(--line)}.drops li>b{color:#a81824;font:600 19px/1.35 "Zilla Slab",Georgia,serif}.drops h3{margin:0 0 4px;font-size:21px}.drops p{margin:0 0 6px;max-width:43rem}.drops small a{display:inline-block;padding:4px 0}
+@media(max-width:760px){.drops li{grid-template-columns:1fr}}.more-drops p{max-width:44rem;font-size:21px}
+.fall{position:absolute;inset:0;overflow:hidden;pointer-events:none}.fall.blue{z-index:0}.hero.kids .grid{position:relative;z-index:1}.fall i{position:absolute;top:0;display:block;translate:0 120px}.fall svg{display:block;width:100%;transform-origin:50% 0;filter:drop-shadow(0 1px 2px #1238)}
+@media(prefers-reduced-motion:no-preference){.fall i{animation:fall 20s linear infinite}.fall svg{animation:sway 3.6s ease-in-out infinite alternate}.fall i:nth-child(even) svg{animation-duration:4.4s;animation-direction:alternate-reverse}}
+@keyframes fall{from{translate:0 -110px}to{translate:0 max(700px,80vh)}}@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@media(max-width:760px){.fall{display:none}}@media print{.fall{display:none}}
+
+.gal.caps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:24px 20px}.gal.caps button{height:auto;max-width:none;background:none;text-align:left;color:var(--ink);font:17px/1.35 "Source Sans 3",sans-serif;display:block;align-self:start}.gal.caps button[hidden]{display:none}.gal.caps img{height:auto;aspect-ratio:4/3;object-position:50% 25%;background:#f3ead6}.gal.caps span{display:block;padding-top:8px}.gal.caps button:hover span{text-decoration:underline}.gal.hits{display:none;margin-bottom:2em}.gal.hits.on{display:grid}
+@media(max-width:760px){.gal.caps{grid-template-columns:1fr 1fr;gap:18px 12px}.gal.caps button{height:auto;max-width:none}.gal.caps button{font-size:16px}}
+.more-list{columns:2 320px;gap:40px;padding:0;list-style:none}.more-list li{break-inside:avoid;padding:8px 0;border-bottom:1px solid #e2d3b0}.more-list b{color:var(--deep);margin-right:8px}
+.fan{margin:0 0 1.6em}.fan img{width:100%;max-width:720px;height:auto}
