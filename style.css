@@ -220,3 +220,4 @@ header.slim .starts{display:none}}
 @media(min-width:1251px){.starts>ul>li:last-child .drop{left:auto;right:0}}
 @media(min-width:1251px) and (max-width:1279px){header.top .wrap{padding-inline:14px}.brand{font-size:19.5px;gap:8px}.brand svg{width:24px}#nav>ul{gap:4px}#nav>ul>li>a{font-size:14px;padding:8px 6.5px}}
 @media print{.hero.kids>.goldline{display:none}}
+.vid .yt{display:block;margin:8px 0 0;font-size:16px;padding:4px 0}
